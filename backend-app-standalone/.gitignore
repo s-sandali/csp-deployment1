@@ -1,0 +1,44 @@
+# .gitignore for .NET projects
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Others
+*.log
+*.vspscc
+*.vssscc
+*.dbmdl
+*.pdb
+*.cache
+*.config
+*.ide
+*.sdf
+*.opensdf
+*.VC.db
+*.vscode/
+
+# Rider
+.idea/
+*.sln.iml
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Static web assets
+**/staticwebassets/
+**/staticwebassets.build.json
+**/staticwebassets.build.endpoints.json
+**/staticwebassets.endpoints.json
